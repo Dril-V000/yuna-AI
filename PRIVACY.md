@@ -9,19 +9,15 @@ YUNA is designed to let you run AI locally on your own Windows device. The infor
 
 ## 1. Information We Process
 
-### 1.1 License and Device-Security Information
+### 1.1 License and Device Information
 
-When you activate or verify a YUNA license, the Software communicates with our licensing service. To validate the license and protect it against unauthorized use, we may process:
+When you activate or verify a YUNA license, the Software communicates with our licensing service. This process may involve your license key, a short derived Device ID, the IP address associated with the request, and activation or verification records.
 
-- Your YUNA license key;
-- A one-way cryptographic hash derived from a hardware identifier (HWID), rather than the original hardware identifier in plain text;
-- An encrypted/protected stored representation of that derived hash;
-- The IP address associated with the activation or verification request;
-- Activation, verification, timestamp, and security-event records.
+YUNA sends the derived Device ID for license validation and device binding. Raw hardware identifiers are not transmitted to the licensing service. The Device ID is derived on your device and is intended to identify the installation/device for license validation without sending the underlying hardware identifiers.
 
-The HWID-derived hash and the associated IP address are stored by our licensing service for license validation, device binding, fraud prevention, and investigation of suspected unauthorized access or license sharing. The HWID-derived value is stored in protected, encrypted form; it is not displayed publicly or made available to other users. Access to license records is restricted to authorized personnel and systems for legitimate operational and security purposes.
+For support purposes, YUNA may provide a way to copy the Device ID to your clipboard. This is a local clipboard action; the Device ID is shared with Code-7 only if you choose to send it to us, for example in a support request.
 
-The original HWID is not intended to be transmitted or stored as plain text by the licensing service. The hash is used to recognize the licensed device without needing to keep the original hardware identifier.
+License state is stored locally using Windows DPAPI protection. The licensing service processes the Device ID and other request information needed to validate activations; this Policy does not claim that the server stores an encrypted HWID or an encrypted HWID hash.
 
 ### 1.2 Support and Communications
 
@@ -39,22 +35,25 @@ When you use local features, your conversations, memory, settings, prompts, and 
 
 - These local files are not automatically uploaded to Code-7's licensing service.
 - Code-7 does not have direct access to your locally stored conversations or files through normal local operation of YUNA.
-- Local data may be accessible to people or software that have access to your Windows account or device. Unless a specific feature says otherwise, do not assume that local application files are separately encrypted.
+- License state is stored locally with Windows DPAPI protection.
+- Provider credentials and configuration stored in `provider.env` are plain text in YUNA's local application data folder. Anyone or any software with access to your Windows account and those files may be able to read them. Protect your Windows account and device, and do not share this file.
+- Approval decisions are recorded in local logs on your device.
+- Local data may be accessible to people or software that have access to your Windows account or device. Unless a specific feature says otherwise, do not assume that all local application files are separately encrypted.
 - You can manage or delete local data using the controls provided by YUNA, where available, or by managing the relevant files on your device.
 
 Your operating system, backups, antivirus software, or other applications may process local files independently of YUNA.
 
-## 3. Advanced Edition System Tools
+## 3. Windows Tools and Manual Approval
 
-YUNA Advanced Edition includes optional Windows-management tools. Depending on the tool used and the operation requested, these may read, create, modify, move, or delete local files and folders; inspect or manage processes and services; access network configuration information; interact with the Windows Registry; or run supported CMD and PowerShell commands.
+YUNA includes optional Windows-management tools. Depending on the tool used and the operation requested, these may read, create, modify, move, or delete local files and folders; inspect or manage processes and services; access network configuration information; interact with the Windows Registry; or run supported CMD and PowerShell commands.
 
-These operations are performed locally on the user's Windows device. YUNA displays a manual approval request before executing supported commands and operations that can change system state. The user can review the proposed action and choose whether to approve it. YUNA does not send a copy of local files or command output to Code-7's licensing service as part of ordinary license validation.
+These operations are performed locally on the user's Windows device. YUNA presents supported commands and state-changing operations through its in-app approval flow. The user can review the proposed action and explicitly approve or reject it before execution. Approval requests delivered through WebSocket messages are not accepted as authorization. Some read-only operations may not require approval. Certain dangerous operations are blocked by YUNA and cannot be authorized through the approval flow. Windows permissions and User Account Control (UAC) continue to apply; approval in YUNA does not itself grant administrator privileges. YUNA does not send a copy of local files or command output to Code-7's licensing service as part of ordinary license validation.
 
 If the user has selected a cloud AI provider, prompts and other information included in the request or conversation context—including information the user chooses to provide from tool results—may be sent to that provider as described in Section 4. The selected provider's own privacy policy and data practices apply. Users should avoid submitting confidential information to cloud services unless they are comfortable with the provider's terms.
 
-## 4. Third-Party AI Providers
+## 4. Third-Party and Cloud Services
 
-YUNA can be used with local AI models. If you choose to connect an external AI provider or cloud API (which may include OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, or another provider supported by your configuration), the prompts and other information needed to fulfil your request may be sent to that provider.
+YUNA can be used with local AI models. If you choose to connect an external AI provider or cloud API (which may include OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, or another provider supported by your configuration), the prompts and other information needed to fulfil your request may be sent to that provider. Depending on the features you enable, YUNA may also communicate with third-party services for cloud speech recognition or synthesis, translation, news, and web search. Information needed to provide those features—such as text, audio, search terms, or request metadata—may be sent to the relevant service.
 
 Those requests are handled under the selected provider's own terms, privacy policy, and data practices. The provider may process or retain submitted information according to your account, settings, and its policies. Any provider usage fees are separate from the YUNA license.
 
@@ -82,7 +81,7 @@ We may share limited information only when reasonably necessary:
 - With professional advisers or authorities where required by law or necessary to protect rights, safety, and security;
 - In connection with investigating suspected fraud, unauthorized license use, or security incidents.
 
-Service providers are permitted to process information only as needed to provide their services or meet applicable obligations. Information submitted directly to a third-party AI provider is governed by that provider's policies, as explained in Section 4.
+Service providers are permitted to process information only as needed to provide their services or meet applicable obligations. Information submitted to third-party AI, speech, translation, news, or web-search services is governed by the relevant provider's terms and privacy practices, as explained in Section 4.
 
 ## 7. Data Retention and Deletion Requests
 
@@ -94,7 +93,7 @@ Some records may need to be retained where required by law or where reasonably n
 
 ## 8. Security
 
-We use reasonable technical and organizational measures designed to protect information processed by our website and licensing service. For example, the HWID-derived hash is stored in protected, encrypted form and access to license records is restricted.
+We use reasonable technical and organizational measures designed to protect information processed by our website and licensing service. For example, locally stored license state is protected using Windows DPAPI. We do not claim that the licensing server stores an encrypted HWID or encrypted HWID hash. We use reasonable safeguards for information handled by our website and licensing service.
 
 No online service, storage system, or transmission method can be guaranteed to be completely secure. We therefore cannot promise absolute security, but we take reasonable steps to reduce the risk of unauthorized access, alteration, or disclosure.
 
