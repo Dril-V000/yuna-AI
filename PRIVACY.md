@@ -52,7 +52,7 @@ These operations are performed locally on the user's Windows device. YUNA displa
 
 If the user has selected a cloud AI provider, prompts and other information included in the request or conversation context—including information the user chooses to provide from tool results—may be sent to that provider as described in Section 4. The selected provider's own privacy policy and data practices apply. Users should avoid submitting confidential information to cloud services unless they are comfortable with the provider's terms.
 
-## 4. Third-Party AI Providers
+## 5. Third-Party AI Providers
 
 YUNA can be used with local AI models. If you choose to connect an external AI provider or cloud API (which may include OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, or another provider supported by your configuration), the prompts and other information needed to fulfil your request may be sent to that provider.
 
@@ -60,7 +60,7 @@ Those requests are handled under the selected provider's own terms, privacy poli
 
 Review the provider's privacy policy before sending personal, confidential, or sensitive information. Choosing a cloud provider is optional; local AI features can keep their AI processing on your device, subject to the behavior of the model and other services you independently configure.
 
-## 4. How We Use Information
+## 5. How We Use Information
 
 We use information described in this Policy for the following purposes:
 
@@ -73,7 +73,7 @@ We use information described in this Policy for the following purposes:
 
 We do not use local conversations or files stored on your device for advertising or licensing analytics.
 
-## 5. How We Share Information
+## 6. How We Share Information
 
 We do not sell or rent personal information.
 
@@ -82,9 +82,9 @@ We may share limited information only when reasonably necessary:
 - With professional advisers or authorities where required by law or necessary to protect rights, safety, and security;
 - In connection with investigating suspected fraud, unauthorized license use, or security incidents.
 
-Service providers are permitted to process information only as needed to provide their services or meet applicable obligations. Information submitted directly to a third-party AI provider is governed by that provider's policies, as explained in Section 3.
+Service providers are permitted to process information only as needed to provide their services or meet applicable obligations. Information submitted directly to a third-party AI provider is governed by that provider's policies, as explained in Section 4.
 
-## 6. Data Retention and Deletion Requests
+## 7. Data Retention and Deletion Requests
 
 We retain license and security records for as long as reasonably necessary to operate license validation, maintain device binding, prevent abuse, resolve disputes, and meet legal obligations. Support communications and technical logs are retained for the period reasonably needed for their purposes.
 
@@ -92,25 +92,25 @@ You may request access to, correction of, or deletion of personal information th
 
 Some records may need to be retained where required by law or where reasonably necessary to establish, exercise, or defend legal claims or protect the licensing service. Deleting license/device records may prevent us from validating or restoring the associated activation.
 
-## 7. Security
+## 8. Security
 
 We use reasonable technical and organizational measures designed to protect information processed by our website and licensing service. For example, the HWID-derived hash is stored in protected, encrypted form and access to license records is restricted.
 
 No online service, storage system, or transmission method can be guaranteed to be completely secure. We therefore cannot promise absolute security, but we take reasonable steps to reduce the risk of unauthorized access, alteration, or disclosure.
 
-## 8. Children's Privacy
+## 9. Children's Privacy
 
 YUNA is not intended for children under 13. If you believe a child under 13 has provided personal information to us, contact **hello@yunaai.online** so we can review the request and take appropriate action.
 
-## 9. International Processing
+## 10. International Processing
 
 Our website, hosting, licensing infrastructure, and third-party providers may process information in countries other than the country where you live. Where applicable, we take reasonable steps to ensure that such processing is handled with appropriate safeguards.
 
-## 10. Changes to This Policy
+## 11. Changes to This Policy
 
 We may update this Privacy Policy as YUNA and its services evolve. The "Last Updated" date at the top indicates when the latest version was published. Where reasonably practicable, we will communicate material changes through an appropriate YUNA or website channel.
 
-## 11. Contact
+## 12. Contact
 
 For privacy questions or requests, contact:
 
