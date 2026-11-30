@@ -60,7 +60,7 @@ Each Basic or Pro license key ("Key") is intended for activation on one device a
 
 ### 3.2 Changing Devices
 
-If you replace your computer or need to move a Pro license to another device, contact **hello@yunaai.online** and provide the relevant Key, the reason for the transfer, and reasonable proof of purchase.
+If you replace your computer or need to move a Basic or Pro license to another device, contact **hello@yunaai.online** and provide the relevant Key, the reason for the transfer, and reasonable proof of purchase.
 
 Transfers require manual approval. Once approved, we may deactivate the previous device binding and authorize the new device. Do not send passwords, wallet recovery phrases, payment-card security codes, or private keys. We will never need them to verify a purchase.
 
@@ -78,7 +78,7 @@ Attempts to bypass licensing protections may result in suspension or revocation,
 You may not:
 
 - Redistribute, publish, sell, rent, lease, or sublicense YUNA itself;
-- Publish, sell, or share an activated Pro license key;
+- Publish, sell, or share an activated Basic or Pro license key;
 - Reverse engineer, decompile, or disassemble the Software, except where applicable law expressly permits it;
 - Circumvent license verification, device binding, or other security mechanisms;
 - Remove or misrepresent copyright, trademark, or proprietary notices;
@@ -203,7 +203,7 @@ Nothing in these Terms excludes a warranty or consumer right that cannot legally
 
 To the maximum extent permitted by applicable law, Code-7 will not be liable for indirect, incidental, special, or consequential losses arising from the use of YUNA, including losses resulting from unsupported hardware, third-party services, or decisions made based on AI-generated content, except where applicable law provides otherwise.
 
-To the maximum extent permitted by law, Code-7's total liability for claims relating to a Pro license will not exceed the amount paid for that license. This limitation does not apply where such limitation is prohibited by law.
+To the maximum extent permitted by law, Code-7's total liability for claims relating to a Basic or Pro license will not exceed the amount paid for that license. This limitation does not apply where such limitation is prohibited by law.
 
 ## 12. Intellectual Property
 
@@ -219,9 +219,9 @@ Live2D and related names are trademarks of their respective owners. "YUNA", the 
 
 You may stop using YUNA at any time.
 
-We may suspend or terminate a Pro license for a material breach of these Terms, subject to the process described in Section 7 and applicable law.
+We may suspend or terminate a Basic or Pro license for a material breach of these Terms, subject to the process described in Section 7 and applicable law.
 
-Following valid termination, you must stop using the Software and delete copies you are not legally entitled to retain. Termination does not remove any refund rights required by applicable law. Microsoft Store Basic entitlements may also be subject to the Microsoft Store's applicable terms and processes.
+Following valid termination, you must stop using the licensed features and delete copies you are not legally entitled to retain. The Windows downloads remain free to obtain, but a suspended or revoked license may no longer activate or unlock its associated license tier. Termination does not remove any refund rights required by applicable law.
 
 ## 14. Changes to These Terms
 
