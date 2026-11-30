@@ -1,7 +1,7 @@
 # Terms of Service
 
-**Last Updated:** November 27, 2026  
-**Effective Date:** November 27, 2026
+**Last Updated:** November 30, 2026  
+**Effective Date:** November 30, 2026
 
 Welcome to **YUNA** ("the Software"), operated by **Code-7** ("we", "us", or "our"). These Terms of Service ("Terms") govern your access to and use of YUNA, our website, and related services (collectively, the "Services").
 
@@ -74,7 +74,17 @@ You may not:
 
 These restrictions apply to the Software itself and do not prohibit lawful content you create using YUNA.
 
-## 5. Payments and Refunds
+## 5. Advanced Edition — Technical Experience, Commands, and User Approval
+
+YUNA Advanced Edition is intended for users who have experience with Windows administration and understand the risks of using system-management tools. It provides expanded capabilities that may include CMD and PowerShell commands, file and folder operations, process and service management, network tools, and Registry operations.
+
+**Manual review and approval:** Before a supported CMD/PowerShell command or a supported operation that can change system state is executed, YUNA presents the proposed command or action for the user to review and requires the user's explicit manual approval. YUNA must not execute the proposed operation unless the user approves it. Read-only actions may not require approval. Users should read the complete approval prompt and must not approve commands they do not understand.
+
+An approved operation may delete or overwrite data, change Windows settings, stop or alter services or processes, affect network configuration, or make Windows or other software unstable. The user is responsible for checking the target, command, and potential effects before approving it. Keep current backups of important files and system data before performing advanced operations.
+
+The Advanced Edition does not provide unrestricted control of Windows. Shutdown, restart, sleep, and logoff operations, as well as attempts to modify, disable, or tamper with Windows Firewall rules, profiles, or services, are blocked by the application and are not available for user approval. Windows permissions and User Account Control (UAC) continue to apply; approval inside YUNA does not itself grant administrator privileges or guarantee that Windows will allow an operation.
+
+## 6. Payments and Refunds
 
 ### 5.1 Pricing
 
