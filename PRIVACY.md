@@ -1,7 +1,7 @@
 # YUNA Privacy Policy
 
-**Last Updated:** November 26, 2026  
-**Effective Date:** November 26, 2026
+**Last Updated:** November 30, 2026  
+**Effective Date:** November 30, 2026
 
 This Privacy Policy explains how **Code-7** ("we", "us", or "our") handles information when you visit the YUNA website, download or use the YUNA desktop application ("YUNA" or the "Software"), activate a license, or contact us.
 
@@ -44,7 +44,15 @@ When you use local features, your conversations, memory, settings, prompts, and 
 
 Your operating system, backups, antivirus software, or other applications may process local files independently of YUNA.
 
-## 3. Third-Party AI Providers
+## 3. Advanced Edition System Tools
+
+YUNA Advanced Edition includes optional Windows-management tools. Depending on the tool used and the operation requested, these may read, create, modify, move, or delete local files and folders; inspect or manage processes and services; access network configuration information; interact with the Windows Registry; or run supported CMD and PowerShell commands.
+
+These operations are performed locally on the user's Windows device. YUNA displays a manual approval request before executing supported commands and operations that can change system state. The user can review the proposed action and choose whether to approve it. YUNA does not send a copy of local files or command output to Code-7's licensing service as part of ordinary license validation.
+
+If the user has selected a cloud AI provider, prompts and other information included in the request or conversation context—including information the user chooses to provide from tool results—may be sent to that provider as described in Section 4. The selected provider's own privacy policy and data practices apply. Users should avoid submitting confidential information to cloud services unless they are comfortable with the provider's terms.
+
+## 4. Third-Party AI Providers
 
 YUNA can be used with local AI models. If you choose to connect an external AI provider or cloud API (which may include OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, or another provider supported by your configuration), the prompts and other information needed to fulfil your request may be sent to that provider.
 
