@@ -3,7 +3,7 @@
 **Last Updated:** November 30, 2026  
 **Effective Date:** November 30, 2026
 
-Welcome to **YUNA** ("the Software"), operated by **Code-7** ("we", "us", or "our"). These Terms of Service ("Terms") govern your access to and use of YUNA, our website, and related services (collectively, the "Services").
+Welcome to **YUNA**, operated by **Code-7** ("we", "us", or "our"). YUNA is offered in two Windows editions: **YUNA Basic**, distributed through the Microsoft Store, and **YUNA Pro**, distributed through the official GitHub release page. These Terms of Service ("Terms") govern your access to and use of either edition, our website, and related services (collectively, the "Services"). "Software" means the edition of YUNA you obtain or use.
 
 By downloading, installing, activating, or using YUNA, you ("you" or the "User") agree to these Terms. If you do not agree, do not use the Software.
 
@@ -13,9 +13,21 @@ By downloading, installing, activating, or using YUNA, you ("you" or the "User")
 
 You must be at least **13 years old** to use YUNA. If you are under 18, you must have permission from a parent or legal guardian where required by applicable law. By using YUNA, you confirm that you meet these requirements.
 
-## 2. License Grant
+## 2. Editions and License Grant
 
-Subject to these Terms and payment of the applicable fee, Code-7 grants you a limited, non-exclusive, non-transferable license to install and use YUNA on one device.
+### 2.1 YUNA Basic — Microsoft Store
+
+YUNA Basic is the standard edition distributed through the Microsoft Store. It provides the core YUNA companion experience. Its available features and permissions are those included in the Store build. Advanced Windows and shell capabilities described for Pro should not be assumed to be included in Basic.
+
+### 2.2 YUNA Pro — GitHub
+
+YUNA Pro is the advanced edition distributed through the official YUNA GitHub release page. It is intended for technically experienced users and may include expanded CMD/PowerShell access and broader Windows tools, such as file and folder operations, process and service management, network tools, and Registry operations. These capabilities are subject to the safeguards and restrictions in Section 5.
+
+The edition you purchased or obtained determines which features and permissions are available. A feature being described in these Terms does not mean it is present in every edition or every release.
+
+### 2.3 License Grant
+
+Subject to these Terms and payment of the applicable fee, Code-7 grants you a limited, non-exclusive, non-transferable license to install and use the edition covered by your purchase on the number of devices authorized by the license keys issued to you. Each individual license key is bound to one device at a time.
 
 The license permits personal use and use in personal content creation, including monetized videos and livestreams, provided that you do not redistribute, resell, sublicense, or commercially exploit the Software itself.
 
@@ -74,9 +86,9 @@ You may not:
 
 These restrictions apply to the Software itself and do not prohibit lawful content you create using YUNA.
 
-## 5. Advanced Edition — Technical Experience, Commands, and User Approval
+## 5. YUNA Pro — Technical Experience, Commands, and User Approval
 
-YUNA Advanced Edition is intended for users who have experience with Windows administration and understand the risks of using system-management tools. It provides expanded capabilities that may include CMD and PowerShell commands, file and folder operations, process and service management, network tools, and Registry operations.
+YUNA Pro is intended for users who have experience with Windows administration and understand the risks of using system-management tools. It provides expanded capabilities that may include CMD and PowerShell commands, file and folder operations, process and service management, network tools, and Registry operations.
 
 **Manual review and approval:** Before a supported CMD/PowerShell command or a supported operation that can change system state is executed, YUNA presents the proposed command or action for the user to review and requires the user's explicit manual approval. YUNA must not execute the proposed operation unless the user approves it. Read-only actions may not require approval. Users should read the complete approval prompt and must not approve commands they do not understand.
 
