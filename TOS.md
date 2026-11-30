@@ -20,37 +20,37 @@ You must be at least **13 years old** to use YUNA. If you are under 18, you must
 
 ## 2. Editions and License Grant
 
-### 2.1 YUNA Basic — Microsoft Store
+### 2.1 YUNA Basic — Free Windows Download
 
-YUNA Basic is the standard edition distributed through the Microsoft Store. It provides the core YUNA companion experience. The features and permissions available in Basic are those included in the Store build. The expanded Windows and shell capabilities described for Pro should not be assumed to be included in Basic.
+YUNA Basic is the standard Windows edition and is available as a free download through the Microsoft Store. It provides the core YUNA companion experience. The features and permissions available in Basic are those included in the Basic build. The expanded Windows and shell capabilities described for Pro should not be assumed to be included in Basic.
 
-A Basic purchase or entitlement made through the Microsoft Store is also subject to the applicable Microsoft Store purchase, account, and distribution terms. Basic is not a GitHub Pro license key.
+The Basic Windows download is free. A separate **Basic license costs $10 USD** and is purchased through the official YUNA website. The Microsoft Store is the download channel; it is not the checkout for the YUNA Basic license.
 
-### 2.2 YUNA Pro — GitHub
+### 2.2 YUNA Pro — Free Windows Download
 
-YUNA Pro is the advanced edition distributed through the official YUNA GitHub release page. It is intended for technically experienced Windows users and may include expanded CMD and PowerShell access, file and folder operations, process and service management, network tools, and Registry operations. These capabilities are subject to the safeguards and restrictions in Section 5.
+YUNA Pro is the advanced Windows edition available as a free download through the official YUNA GitHub release page. It is intended for technically experienced Windows users and may include expanded CMD and PowerShell access, file and folder operations, process and service management, network tools, and Registry operations. These capabilities are subject to the safeguards and restrictions in Section 5.
 
-The official YUNA website identifies the current Pro release and the available purchase methods. Features may vary between releases. A feature described in these Terms is not a guarantee that it appears in every release or edition.
+The Pro Windows download is free. A separate **Pro license costs $15 USD** and is purchased through the official YUNA website using the payment methods shown there. Ko-fi may be offered for Pro; PayPal is available for both Basic and Pro. Features may vary between releases. A feature described in these Terms is not a guarantee that it appears in every release or edition.
 
 ### 2.3 License Grant
 
 Subject to the applicable purchase and these Terms, Code-7 grants you a limited, non-exclusive license to use the edition covered by your purchase.
 
-For YUNA Pro, each separately issued license key authorizes use on **one device at a time**. A Pro purchase may include up to **three separate license keys**, as stated on the purchase page or in the delivery confirmation. Each key is a separate license. You may use the keys on your own devices or give an unused, separately issued key to another person. Once a key is activated, that individual key must not be shared between people or used on multiple devices at the same time.
+For YUNA Basic, one separately issued license key authorizes use on **one device at a time**. A Basic license costs $10 USD.
 
-For YUNA Basic, your Microsoft Store entitlement governs access to the Store edition. Basic does not require a YUNA Pro license key unless a future Store build expressly states otherwise.
+For YUNA Pro, each separately issued license key authorizes use on **one device at a time**. A Pro purchase may include up to **three separate license keys**, as stated on the purchase page or in the delivery confirmation. Each key is a separate license. You may use the keys on your own devices or give an unused, separately issued key to another person. Once a key is activated, that individual key must not be shared between people or used on multiple devices at the same time.
 
 The license permits personal use and use in personal content creation, including monetized videos and livestreams, provided that you do not redistribute, resell, sublicense, or commercially exploit the Software itself.
 
 Updates, bug fixes, improvements, and new features released within the major version covered by your purchase are included, subject to availability. A newer major version may be offered as a separate paid upgrade. You are not required to upgrade: you may continue using the version covered by your existing license, with the features included in that version, subject to these Terms.
 
-## 3. Pro License Keys and Device Binding
+## 3. License Keys and Device Binding
 
-This section applies to YUNA Pro license keys. Microsoft Store entitlements for Basic are handled through the Microsoft Store.
+This section applies to website-issued Basic and Pro license keys. The Microsoft Store and GitHub are free Windows download channels; license purchases and key delivery are handled through the YUNA website.
 
 ### 3.1 One Key, One Device
 
-Each Pro license key ("Key") is intended for activation on one device at a time. The licensing service may use a derived Device ID to bind a Key to its authorized device.
+Each Basic or Pro license key ("Key") is intended for activation on one device at a time. The licensing service may use a derived Device ID to bind a Key to its authorized device. A Basic purchase includes one Key; a Pro purchase may include up to three separate Keys.
 
 - Do not publish, sell, or share an activated Key with another person.
 - A separate, unused additional key included with a Pro purchase may be gifted to another person. This does not permit sharing an activated key.
@@ -101,37 +101,38 @@ Pro does not provide unrestricted control of Windows. Some dangerous or sensitiv
 
 ### 6.1 Pricing
 
-The price for YUNA Basic is displayed on its Microsoft Store listing. The current advertised price for YUNA Pro is displayed on the YUNA website and at the relevant checkout. Prices may change for future purchases; a change does not alter the amount already paid for an existing purchase.
+The current advertised license prices are **$10 USD for Basic** and **$15 USD for Pro**, as displayed on the YUNA website and at checkout. The Windows downloads themselves are free. Prices may change for future purchases; a change does not alter the amount already paid for an existing purchase.
 
 ### 6.2 Payment Methods
 
-- **Basic:** purchased through the Microsoft Store. Microsoft Store payment and refund processes apply to that transaction, subject to applicable law.
-- **Pro:** may be purchased through the Ko-fi or PayPal options shown on the YUNA website. Those website checkout options are for Pro license purchases.
+- **Basic:** purchased through the PayPal checkout on the YUNA website.
+- **Pro:** purchased through the PayPal checkout or, where offered, the Ko-fi checkout on the YUNA website.
+- The Microsoft Store and GitHub release pages are free Windows download channels and do not process the website license purchase.
 - **Other methods:** USDT on the Ethereum network (ERC20) may be accepted only when Code-7 explicitly offers it for a particular purchase.
 
 Before sending cryptocurrency, verify both the wallet address and the network. Payments sent through an unsupported network or in an unsupported token may be permanently unrecoverable. Contact us if you believe you made a payment error; recovery cannot be guaranteed.
 
-A Pro license key may be delivered after the payment has been verified. Keep your order receipt or transaction reference as proof of purchase.
+A Basic or Pro license key may be delivered after the payment has been verified. Keep your order receipt or transaction reference as proof of purchase.
 
-### 6.3 Pro Refund Requests
+### 6.3 Website License Refund Requests
 
-Pro refund requests are assessed in accordance with applicable consumer-protection laws and the circumstances of the purchase.
+Basic and Pro website license refund requests are assessed in accordance with applicable consumer-protection laws and the circumstances of the purchase.
 
 You may contact us to request a refund if:
 
 - A duplicate or erroneous payment was made;
-- YUNA Pro has a significant technical defect that prevents an essential advertised function from working on a supported system, and support cannot reasonably resolve the issue; or
+- YUNA has a significant technical defect that prevents an essential advertised function of the purchased license tier from working on a supported system, and support cannot reasonably resolve the issue; or
 - A refund is otherwise required by applicable law.
 
 Please contact us within **14 days of purchase where possible**, including proof of purchase and a description of the issue. This request period does not limit any longer or mandatory rights provided by applicable law.
 
-For Basic purchases, use the Microsoft Store's available refund process. Nothing in these Terms removes any statutory or platform refund rights that apply to your purchase.
+For the free Windows download, Microsoft Store or GitHub download policies may apply to distribution and access. A website license purchase is handled under this Section. Nothing in these Terms removes any statutory or platform refund rights that apply to your purchase.
 
 Please contact support before initiating a payment dispute where reasonably possible so we have an opportunity to investigate. This does not restrict any legal rights you may have.
 
 ## 7. License Suspension and Revocation
 
-We may suspend or revoke a Pro license if there is reasonable evidence that the user has:
+We may suspend or revoke a Basic or Pro license if there is reasonable evidence that the user has:
 
 - Shared, sold, or distributed an activated license key;
 - Circumvented or attempted to bypass license verification;
@@ -149,7 +150,7 @@ Any refund eligibility will be determined in accordance with applicable law and 
 
 YUNA is designed to keep conversations and personal files on your device when you use local features.
 
-For Pro license activation and verification, the Software may transmit a license key or license reference, a derived Device ID, and the IP address associated with the activation or verification request to the licensing service. The Device ID is used for device binding and license validation. The original hardware identifier is not intended to be transmitted as plain text. The licensing service may process activation, verification, and security records needed to operate the license system. We do not claim that the server stores an encrypted HWID or encrypted HWID hash.
+For Basic and Pro license activation and verification, the Software may transmit a license key or license reference, a derived Device ID, and the IP address associated with the activation or verification request to the licensing service. The Device ID is used for device binding and license validation. The original hardware identifier is not intended to be transmitted as plain text. The licensing service may process activation, verification, and security records needed to operate the license system. We do not claim that the server stores an encrypted HWID or encrypted HWID hash.
 
 We do not intentionally collect or receive your local conversations, files, or other local content through the licensing service.
 
