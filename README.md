@@ -2,6 +2,8 @@
 
 A Windows desktop AI companion that brings voice conversations, expressive Live2D characters, and customizable personalities together in one app.
 
+> **Advanced Windows tools — read before using:** The GitHub edition is intended for technically experienced Windows users. Supported CMD/PowerShell commands and operations that can change system state require your explicit manual approval before execution. Review every proposed command and target carefully. Approved operations can still cause data loss or Windows configuration problems. Keep backups of important data. YUNA approval does not bypass Windows permissions or UAC. Shutdown, restart, sleep, logoff, and Windows Firewall tampering remain blocked.
+
 **Talk. Listen. See your companion react. Make it yours.**
 
 <p align="center">
