@@ -52,7 +52,7 @@ These operations are performed locally on the user's Windows device. YUNA displa
 
 If the user has selected a cloud AI provider, prompts and other information included in the request or conversation context—including information the user chooses to provide from tool results—may be sent to that provider as described in Section 4. The selected provider's own privacy policy and data practices apply. Users should avoid submitting confidential information to cloud services unless they are comfortable with the provider's terms.
 
-## 5. Third-Party AI Providers
+## 4. Third-Party AI Providers
 
 YUNA can be used with local AI models. If you choose to connect an external AI provider or cloud API (which may include OpenAI, Anthropic, Google Gemini, DeepSeek, Groq, or another provider supported by your configuration), the prompts and other information needed to fulfil your request may be sent to that provider.
 
