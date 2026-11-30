@@ -84,7 +84,7 @@ An approved operation may delete or overwrite data, change Windows settings, sto
 
 The Advanced Edition does not provide unrestricted control of Windows. Shutdown, restart, sleep, and logoff operations, as well as attempts to modify, disable, or tamper with Windows Firewall rules, profiles, or services, are blocked by the application and are not available for user approval. Windows permissions and User Account Control (UAC) continue to apply; approval inside YUNA does not itself grant administrator privileges or guarantee that Windows will allow an operation.
 
-## 6. Payments and Refunds
+## 7. Payments and Refunds
 
 ### 5.1 Pricing
 
@@ -115,7 +115,7 @@ Please submit requests within 14 days of purchase where possible, including proo
 
 Please contact us before initiating a payment dispute so that we have an opportunity to investigate and help resolve the issue. This does not restrict any legal rights you may have.
 
-## 6. License Suspension and Revocation
+## 7. License Suspension and Revocation
 
 We may suspend or revoke a license if there is reasonable evidence that the user has:
 
@@ -129,7 +129,7 @@ Where appropriate, we will provide notice and an opportunity to resolve the issu
 
 Any refund eligibility will be determined in accordance with applicable law and the circumstances of the case.
 
-## 7. Privacy and Data
+## 8. Privacy and Data
 
 ### 7.1 Data We Process
 
@@ -157,7 +157,7 @@ Review the selected provider's policies before sending sensitive information.
 
 For questions about privacy or license-related data, contact **hello@yunaai.online**. See our [Privacy Policy](https://yunaai.online/privacy/) for details.
 
-## 8. Updates and Support
+## 9. Updates and Support
 
 ### 8.1 Updates and Major Versions
 
@@ -180,7 +180,7 @@ Support channels:
 - **Email:** hello@yunaai.online
 - **YouTube:** https://www.youtube.com/@code7kjt
 
-## 9. Disclaimer of Warranties
+## 10. Disclaimer of Warranties
 
 To the maximum extent permitted by applicable law, YUNA is provided "AS IS" and "AS AVAILABLE", without warranties that are not expressly provided or required by law.
 
@@ -190,7 +190,7 @@ You are responsible for evaluating AI-generated content before relying on it.
 
 Nothing in these Terms excludes a warranty or consumer right that cannot legally be excluded.
 
-## 10. Limitation of Liability
+## 11. Limitation of Liability
 
 To the maximum extent permitted by applicable law, Code-7 will not be liable for indirect, incidental, special, or consequential losses arising from the use of YUNA.
 
@@ -198,7 +198,7 @@ This includes losses resulting from unsupported hardware, third-party services, 
 
 To the maximum extent permitted by law, Code-7's total liability for claims relating to a license will not exceed the amount paid for that license. This limitation does not apply where such limitation is prohibited by law.
 
-## 11. Intellectual Property
+## 12. Intellectual Property
 
 The YUNA application, its original source code, original interface design, branding, and original artwork are owned by Code-7 or used under applicable permissions.
 
@@ -208,7 +208,7 @@ Any statement that a third-party model may be used commercially, modified, or re
 
 Live2D and related names are trademarks of their respective owners. "YUNA", the YUNA logo, and Code-7 branding may not be used in a way that falsely suggests endorsement or affiliation without prior permission.
 
-## 12. Termination
+## 13. Termination
 
 You may stop using YUNA at any time.
 
@@ -216,19 +216,19 @@ We may suspend or terminate a license for a material breach of these Terms, subj
 
 Following valid termination, you must stop using the Software and delete copies you are not legally entitled to retain. Termination does not remove any refund rights required by applicable law.
 
-## 13. Changes to These Terms
+## 14. Changes to These Terms
 
 We may revise these Terms from time to time. The "Last Updated" date will indicate when the latest changes were made.
 
 Material changes will be communicated through an appropriate channel where reasonably practicable. Continued use after changes take effect may constitute acceptance where permitted by law. If you disagree with a change, you may stop using YUNA, subject to any rights attached to your existing license.
 
-## 14. Governing Law
+## 15. Governing Law
 
 These Terms are governed by the laws of Algeria, subject to mandatory consumer-protection laws and any other legal requirements that apply to your purchase.
 
 Any dispute will be handled by a competent court with jurisdiction under applicable law. Nothing in these Terms removes a right to bring a claim before a court where that right cannot legally be waived.
 
-## 15. Contact
+## 16. Contact
 
 For questions, support, or legal inquiries:
 
