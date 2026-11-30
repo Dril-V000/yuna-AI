@@ -84,7 +84,7 @@ An approved operation may delete or overwrite data, change Windows settings, sto
 
 The Advanced Edition does not provide unrestricted control of Windows. Shutdown, restart, sleep, and logoff operations, as well as attempts to modify, disable, or tamper with Windows Firewall rules, profiles, or services, are blocked by the application and are not available for user approval. Windows permissions and User Account Control (UAC) continue to apply; approval inside YUNA does not itself grant administrator privileges or guarantee that Windows will allow an operation.
 
-## 7. Payments and Refunds
+## 6. Payments and Refunds
 
 ### 5.1 Pricing
 
